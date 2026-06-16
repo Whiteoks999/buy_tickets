@@ -1,0 +1,500 @@
+@font-face {
+    font-family: 'MyFont'; /* Название шрифта */
+    src: url('font/Mulish-ExtraLight.ttf') format('ttf'), /* Основной формат */
+         url('font/Mulish-Light.ttf') format('ttf');   /* Резервный формат */
+    font-weight: 400; /* Обычный вес */
+    font-style: normal; /* Обычный стиль */
+}
+@font-face {
+    font-family: 'MyFontBold'; /* Название шрифта */
+    src: url('font/Mulish-Bold.ttf') format('ttf');
+    font-weight: 400; /* Обычный вес */
+    font-style: normal; /* Обычный стиль */
+}
+a {
+    text-decoration: none;
+}
+/* Общие стили */
+body {
+    font-family: 'MyFont';
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+}
+
+h2 {
+    color: #174861;
+    text-align: center;
+}
+
+h3 {
+    color: #174861;
+}
+
+::placeholder {
+    color: #174861;
+}  
+
+#data{
+    color: #174861;
+}
+/* Навигационная панель */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+/* Левая часть навигации */
+.navbar-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.logo span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #415965;
+}
+
+/* Правая часть навигации */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.navbar-link {
+    font-size: 1.5rem;
+    color: #174861;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar-link:hover {
+    text-decoration: underline;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-name {
+    font-size: 1.5rem;
+    color: #174861;
+}
+  
+.bac_fon {
+    background: url('img/fon_for_form.jpg');
+    background-size:cover;
+    padding-bottom: 60px;
+}
+/* Форма */
+.form-section {
+    background-color:  rgba(255, 255, 255, 0.75);
+    padding: 2rem;
+    margin: auto auto;
+    border-radius: 20px;
+    max-width: 600px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.input-group {
+    margin-bottom: 1rem;
+    font-size: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #12384a;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.submit-button {
+    font-family: 'MyFontBold';
+    font-weight:bold;
+    width: 100%;
+    padding: 1rem;
+    background-color: #174861;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #174861;
+}
+
+/* Результаты поиска */
+.results-section {
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 800px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.slots {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+}
+
+/* Карточка */
+.slot {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.slot:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Заголовок маршрута */
+.slot h3 {
+    font-size: 1.2rem;
+    color: #174861;
+    margin-bottom: 0.5rem;
+}
+
+/* Информация о рейсе */
+.slot p {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+    color: #174861;
+}
+
+.slot .label {
+    font-weight: bold;
+    color: #174861;
+}
+
+.slot .price {
+    font-size: 1.1rem;
+    color: #004494;
+    font-weight: bold;
+}
+
+/* Кнопка */
+.book-button {
+    font-family: 'MyFontBold';
+    display: block;
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #174861;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.3s;
+}
+
+.book-button:hover {
+    background-color: #004494;
+}
+/* Оплата */
+.payment-section {
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 600px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.payment-form .input-group {
+    margin-bottom: 1rem;
+}
+
+.pay-button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #174861;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.pay-button:hover {
+    background-color: #174861;
+}
+
+.sorting {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+/* Стили для сортировки */
+/* Секция сортировки и фильтрации */
+.sorting-section {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding: 1rem;
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #ddd;
+    gap: 1rem;
+    padding: 1rem;
+    margin: 1rem 0;
+    background-color: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.sorting {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.sorting label {
+    font-size: 1rem;
+}
+
+.sorting select {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+/* Стили для фильтра */
+.filter {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.filter-button {
+    padding: 0.5rem 1rem;
+    background-color: #174861;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.filter-button:hover {
+    background-color: #174861;
+}
+
+.filter-dropdown {
+    position: absolute;
+    top: 3rem;
+    left: 0;
+    width: 250px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: none;
+}
+
+.filter-dropdown.active {
+    display: block;
+}
+
+.filter-tabs {
+    display: flex;
+    justify-content: space-around;
+    padding: 0.5rem;
+    border-bottom: 1px solid #ddd;
+    background-color: #f8f8f8;
+}
+
+.filter-tabs .tab {
+    flex: 1;
+    text-align: center;
+    padding: 0.5rem;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+    font-size: 0.9rem;
+}
+
+.filter-tabs .tab.active {
+    font-weight: bold;
+    color: #174861;
+}
+
+.filter-options {
+    padding: 0.5rem;
+}
+
+.filter-option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 0.5rem;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.filter-option:hover {
+    background-color: #f0f0f0;
+}
+
+.hidden {
+    display: none;
+}
+.filter-price-section {
+    padding: 1rem;
+    margin: 1rem 0;
+    background-color: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.price-filter {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.price-filter label {
+    font-size: 1rem;
+    color: #174861;
+}
+
+.price-filter input {
+    width: 100px;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.price-filter button {
+    padding: 0.5rem 1rem;
+    background-color: #174861;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.price-filter button:hover {
+    background-color: #174861;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    background: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    border-radius: 8px;
+    z-index: 1000;
+}
+
+.modal .seats-container {
+    display: grid;
+    grid-template-columns: repeat(5, 60px); /* 4 места + широкий проход */
+    grid-gap: 10px;
+    justify-content: center;
+}
+
+.modal .seat {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.modal .seat.selected {
+    background-color: #004494;
+    color: white;
+}
+
+.modal .seat.booked {
+    background-color: #d3d3d3;
+    cursor: not-allowed;
+}
+
+.modal .close {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: #174861;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.modal .close:hover,
+.modal .pay:hover {
+    background-color: #004494;
+}
+
+.modal .pay {
+    margin-left: 10px;
+}
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}

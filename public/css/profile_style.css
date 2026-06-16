@@ -1,0 +1,169 @@
+/* Общий стиль */
+@font-face {
+    font-family: 'MyFont'; /* Название шрифта */
+    src: url('font/Mulish-ExtraLight.ttf') format('ttf'), /* Основной формат */
+         url('font/Mulish-Light.ttf') format('ttf');   /* Резервный формат */
+    font-weight: 400; /* Обычный вес */
+    font-style: normal; /* Обычный стиль */
+}
+@font-face {
+    font-family: 'MyFontBold'; /* Название шрифта */
+    src: url('font/Mulish-Bold.ttf') format('ttf');
+    font-weight: 400; /* Обычный вес */
+    font-style: normal; /* Обычный стиль */
+}
+
+a {
+    text-decoration: none;
+}
+/* Навигационная панель */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+/* Левая часть навигации */
+.navbar-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.logo span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #415965;
+}
+
+/* Правая часть навигации */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.navbar-link {
+    font-size: 1.5rem;
+    color: #174861;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar-link:hover {
+    text-decoration: underline;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-name {
+    font-size: 1.5rem;
+    color: #174861;
+}
+
+body {
+    font-family: 'MyFont';
+    color: #12384a;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    background-size:cover;
+}
+
+.container {
+
+    margin: 20px auto;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.container_ {
+
+    margin: 20px auto;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.filters {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filters label {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.filters select {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.trip-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    padding: 20px;
+    text-align: left;
+}
+
+.card h2 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.card .price {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #007bff;
+}
